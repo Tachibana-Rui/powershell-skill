@@ -1,0 +1,4 @@
+interface:
+  display_name: "PowerShell Skill"
+  short_description: "Run reliable PowerShell and cross-shell commands"
+  default_prompt: "Use $powershell-skill to run this Windows command safely and diagnose any quoting or native-process failures."
